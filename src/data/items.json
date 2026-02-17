@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone",
+    "price": 250.99,
+    "imgUrl": "/imgs/smartphone.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "PC",
+    "price": 1799,
+    "imgUrl": "/imgs/computer.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Banana",
+    "price": 1.05,
+    "imgUrl": "/imgs/banana.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Car",
+    "price": 14000,
+    "imgUrl": "/imgs/car.jpg"
+  }
+]
